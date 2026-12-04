@@ -1,0 +1,1 @@
+{"name":"structural-analysis-engine","version":"0.1.0","private":true,"license":"MIT","scripts":{"build":"tsc","test":"npm run build && node test.cjs"},"devDependencies":{"typescript":"5.8.3"}}
